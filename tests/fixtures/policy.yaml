@@ -1,0 +1,6 @@
+agents:
+  - name: "BotA"
+    allow:
+      - "/data"
+    deny:
+      - "/secret"
